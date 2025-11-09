@@ -70,4 +70,4 @@ Design a **data-driven loyalty program** to segment customers and optimize rewar
 ## 📈 Author
 **Nishit Shukla**  
 _Data Science & Analytics Enthusiast_  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+🔗 [LinkedIn](https://www.linkedin.com/in/nishitshukla/) | [GitHub](https://github.com/Nishit0910)
